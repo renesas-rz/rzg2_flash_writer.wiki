@@ -7,5 +7,5 @@ Please refer to the following information about the purpose is for each branch o
 | [rz_g2l](https://github.com/renesas-rz/rzg2_flash_writer/tree/rz_g2l) | active | RZ/G2L, /G2LC, /G2UL, /V2L | Used in BSP v1.x and VLP/G v3.0 |
 | [rz_five](https://github.com/renesas-rz/rzg2_flash_writer/tree/rz_five) | active | RZ/Five | |
 | [rz_v2m](https://github.com/renesas-rz/rzg2_flash_writer/tree/rz_v2m) | active | RZ/V2M | |
-| [rz_v2m](https://github.com/renesas-rz/rzg2_flash_writer/tree/rz_v2ma) | active | RZ/V2MA | |
+| [rz_v2ma](https://github.com/renesas-rz/rzg2_flash_writer/tree/rz_v2ma) | active | RZ/V2MA | |
 
